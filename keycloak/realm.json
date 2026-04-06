@@ -1,0 +1,38 @@
+{
+  "realm": "pedeai",
+  "enabled": true,
+
+  "roles": {
+    "realm": [
+      { "name": "ADMIN" },
+      { "name": "USER" }
+    ]
+  },
+
+  "clients": [
+    {
+      "clientId": "backend",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "7f2c0f9b5d4a2a8c3b",
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "redirectUris": ["*"]
+    }
+  ],
+
+  "users": [
+    {
+      "username": "dev",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "dev",
+          "temporary": false
+        }
+      ],
+      "realmRoles": ["ADMIN"]
+    }
+  ]
+}
